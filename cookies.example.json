@@ -1,0 +1,22 @@
+[
+  {
+    "name": "session",
+    "value": "TU_TOKEN_DE_SESION_AQUI",
+    "domain": "prescripcion-medica.onrender.com",
+    "path": "/",
+    "expires": 1735689600,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "__Secure-1PSID",
+    "value": "COOKIE_DE_GOOGLE_AQUI",
+    "domain": ".google.com",
+    "path": "/",
+    "expires": 1735689600,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

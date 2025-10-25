@@ -1,0 +1,22 @@
+{
+  "name": "prescripcion-medica-puppeteer",
+  "version": "1.0.0",
+  "description": "Proyecto Puppeteer para explorar roles en Prescripción Médica",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test-simple": "node test-simple.js",
+    "quick-test": "node quick-test.js",
+    "test-admin": "node test-admin.js",
+    "test-doctor": "node test-doctor.js",
+    "test-patient": "node test-patient.js",
+    "test-all": "node test-all-roles.js",
+    "help": "node cookie-manager.js"
+  },
+  "keywords": ["puppeteer", "testing", "automation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}

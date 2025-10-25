@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Cookies (contienen datos sensibles de sesión)
+cookies.json
+cookies-*.json
+*.cookies.json
+
+# Screenshots
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Resultados y reportes
+results-*.json
+report-*.json
+report-*.html
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporal
+tmp/
+temp/
